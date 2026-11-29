@@ -1,8 +1,7 @@
 pull_request_rules:
-  - name: auto-merge
+  - name: render-title
     conditions:
       - base=main
     actions:
-      merge:
-        method: merge
-        commit_message_format: "{{ pull_request.title }}"
+      comment:
+        message: "{{ pull_request.title }}"
