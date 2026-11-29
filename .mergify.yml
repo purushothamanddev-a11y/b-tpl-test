@@ -5,4 +5,4 @@ pull_request_rules:
     actions:
       merge:
         method: merge
-        commit_message_template: "{{ pull_request.title }}"
+        commit_message_format: "{{ pull_request.title }}"
